@@ -1,0 +1,7 @@
+button{
+  background-color: lightgreen;
+  padding: 10px 20px;
+}
+
+
+@import "tailwindcss";
